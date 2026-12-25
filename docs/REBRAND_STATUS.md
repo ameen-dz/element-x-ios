@@ -41,7 +41,7 @@ générées et les images.
    notifications app fermée, contrôle réseau. Le simulateur ne peut pas tester le retour de connexion ni les notifications.
 5. Relecture des textes arabes par un arabophone ; traduction anglaise et arabe du slogan à valider.
 6. Pages `ameen.dz/aide`, `/confidentialite`, `/conditions` (avant TestFlight).
-7. ~~Archive App Store~~ : envoyée à App Store Connect le 20/11 (version 26.11.0, build 1). Mac enregistré comme appareil sur le compte développeur (exigé par Xcode pour signer). Filtrage des notifications (`com.apple.developer.usernotifications.filtering`) retiré de l'extension NSE en attendant l'accord d'Apple (demande à envoyer, texte dans la fiche App Store du coffre).
+7. ~~Archive App Store~~ : envoyée à App Store Connect le 20/11 (version 26.11.0, build 1). Mac enregistré comme appareil sur le compte développeur (exigé par Xcode pour signer). Filtrage des notifications (`com.apple.developer.usernotifications.filtering`) retiré de l'extension NSE le 20/11, puis **remis le 25/12** (version 26.12.0) après l'accord d'Apple. Cette autorisation sert aussi à faire sonner les appels (`CXProvider.reportNewIncomingVoIPPushPayload`). Sonnerie pas encore testée sur un vrai iPhone.
 8. Fusion d'une nouvelle version amont dans `upstream-sync` puis `brand/main`, pour tester.
 
 ## Écarts avec `REBRAND_PLAN.md`
